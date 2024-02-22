@@ -1,5 +1,3 @@
-# Dodge Challenger Common Issues and Solutions
-
 ![Dodge Challenger Common Issues and Solutions (Service My Car)](https://miro.medium.com/v2/resize:fit:828/format:webp/0*HNYAR9X3Gzjk5N7i)
 
 
